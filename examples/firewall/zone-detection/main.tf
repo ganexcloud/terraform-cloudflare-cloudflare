@@ -27,11 +27,27 @@ module "rulesets" {
       action_parameters = {
         id = "4814384a9e5d4991b9815dcfc25d2f1f"
         overrides = {
+          # Keep PL1 by disabling every higher paranoia level.
+          categories = [
+            {
+              category = "paranoia-level-2"
+              enabled  = false
+            },
+            {
+              category = "paranoia-level-3"
+              enabled  = false
+            },
+            {
+              category = "paranoia-level-4"
+              enabled  = false
+            },
+          ]
           rules = [
             {
-              # Set Log on the rule that evaluates the accumulated OWASP score.
-              id     = "6179ae15870a4bb7b2d480d4843b323c"
-              action = "log"
+              # Apply Log at the accumulated OWASP score threshold.
+              id              = "6179ae15870a4bb7b2d480d4843b323c"
+              action          = "log"
+              score_threshold = 40
             },
           ]
         }
