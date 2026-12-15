@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.0](https://github.com/ganexcloud/terraform-cloudflare-cloudflare/compare/v1.1.0...v1.2.0) (2026-12-15)
+
+### Features
+
+* **rulesets:** add opt-in leaked credentials detection ([#10](https://github.com/ganexcloud/terraform-cloudflare-cloudflare/issues/10)) ([08b942e](https://github.com/ganexcloud/terraform-cloudflare-cloudflare/commit/08b942ecd33bda46109f74628e1f07f591b86dc1))
+
 ## [1.1.0](https://github.com/ganexcloud/terraform-cloudflare-cloudflare/compare/v1.0.7...v1.1.0) (2026-11-18)
 
 ### Features
